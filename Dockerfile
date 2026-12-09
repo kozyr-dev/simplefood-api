@@ -11,7 +11,7 @@
 
 # The Node of .nvmrc, pinned to a release so a rebuild gives the same image.
 # Every stage starts from this one line; Dependabot proposes the bumps.
-FROM node:24.22.3-alpine3.24 AS base
+FROM node:24.23.0-alpine3.24 AS base
 
 # ---- The API: `nest build`, so the Swagger plugin runs (src -> dist)
 FROM base AS build
